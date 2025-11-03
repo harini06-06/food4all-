@@ -1,0 +1,69 @@
+.logo {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
+
+.site-header {
+  text-align: center;
+  background-color: #fff6ec; /* peach background */
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.site-header h1 {
+  color: #3d6028; /* green text */
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.site-header .tagline {
+  color: #c64b2c; /* soft red accent */
+  font-size: 16px;
+}
+/* --- Splash Screen Styling --- */
+body.splash {
+  background-color: #fde7da; /* peach background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  flex-direction: column;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.splash-container {
+  animation: fadeIn 2s ease-in-out;
+}
+
+.splash-logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+h1 {
+  color: #d6482f; /* red-orange color */
+  font-size: 2rem;
+  margin: 0;
+}
+
+.tagline {
+  color: #2b7a0b; /* green */
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.logo {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
